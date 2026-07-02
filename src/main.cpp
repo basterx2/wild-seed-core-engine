@@ -6,6 +6,7 @@ Engine engine;
 void setup() {
     Serial.begin(115200);
     delay(1500);
+    randomSeed(analogRead(0));
 
     Serial.println("=== WILD SEED CORE START ===");
 
